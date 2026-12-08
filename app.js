@@ -121,6 +121,294 @@ const PROGRAMS = [
   "Electromechanical Engineering"
 ];
 
+const PROGRAM_COURSEWORK = {
+  "Multimedia Design and Development": {
+    campus: "North Campus · Blackboard",
+    courseCodes: ["MDIA 1004", "MDIA 1102", "MDIA 2010", "MDIA 2104", "MDIA 2201"],
+    assignments: [
+      "Interactive Motion Reel Storyboard",
+      "Responsive Brand Microsite Prototype",
+      "Kinetic Typography Motion Project",
+      "3D Asset & Studio Lighting Package",
+      "Cross-Platform Media Campaign Deck",
+      "Audio-Visual Storytelling Rough Cut",
+      "UI Micro-Interaction & Lottie Export",
+      "Interactive Digital Publication Layout",
+      "Interactive Canvas & SVG Animation Lab",
+      "Capstone Multimedia Pitch Package"
+    ],
+    quizzes: [
+      "Motion Principles & Keyframing Quiz",
+      "Digital Video Codecs & Compression Quiz",
+      "Interactive Storytelling & UX Quiz",
+      "Multimedia Production Pipeline Quiz",
+      "Vector vs. Raster Workflows Quiz",
+      "Web Audio & Media Accessibility Quiz"
+    ]
+  },
+  "Graphic Design": {
+    campus: "North Campus · Blackboard",
+    courseCodes: ["GDGN 101", "GDGN 112", "GDGN 204", "GDGN 215", "GDGN 301"],
+    assignments: [
+      "Editorial Magazine Spread Layout",
+      "Brand Identity & Style Guide Book",
+      "Packaging Die-Line & 3D Mockup",
+      "Swiss Grid Poster Series Deliverable",
+      "Custom Logotype & Monogram Study",
+      "Print Pre-Press & Spot Colour Package",
+      "Expressive Typography Specimen Booklet",
+      "Visual System Campaign Deliverables",
+      "Environmental Wayfinding Signage Concept",
+      "Portfolio Print Production Proof"
+    ],
+    quizzes: [
+      "Typography Anatomy & Hierarchy Quiz",
+      "Colour Theory & CMYK Print Quiz",
+      "Design History & Modernism Quiz",
+      "Grid Systems & Composition Quiz",
+      "Pre-Press, Bleeds & Paper Stock Quiz",
+      "Brand Strategy & Visual Semiotics Quiz"
+    ]
+  },
+  "UX Design": {
+    campus: "North Campus · Blackboard",
+    courseCodes: ["UXDG 1010", "UXDG 1020", "UXDG 2010", "UXDG 2030", "UXDG 2100"],
+    assignments: [
+      "User Persona & Journey Map Synthesis",
+      "Moderated Usability Testing Report",
+      "Low-to-High Fidelity Wireframe Flow",
+      "Information Architecture & Card Sort Audit",
+      "WCAG 2.2 Accessibility Compliance Review",
+      "Interactive Figma Design System Library",
+      "Heuristic Evaluation & Redesign Deck",
+      "Mobile Onboarding Prototype & Critique",
+      "User Interview Affinity Diagram Brief",
+      "End-to-End UX Case Study Draft"
+    ],
+    quizzes: [
+      "Cognitive Load & UX Laws Quiz",
+      "Qualitative Research Methods Quiz",
+      "WCAG Accessibility Standards Quiz",
+      "Information Architecture & Taxonomy Quiz",
+      "Usability Metrics & A/B Testing Quiz",
+      "Interaction Patterns & Microcopy Quiz"
+    ]
+  },
+  "Web Development": {
+    campus: "North Campus · Blackboard",
+    courseCodes: ["HTTP 5110", "HTTP 5111", "HTTP 5112", "HTTP 5211", "HTTP 5214"],
+    assignments: [
+      "RESTful Express & MongoDB API Build",
+      "Responsive CSS Grid Portfolio Layout",
+      "React State & Client Routing App",
+      "Accessible Form Validation & Auth Flow",
+      "Full-Stack CRUD Deployment Milestone",
+      "Core Web Vitals & Performance Audit",
+      "TypeScript Component Refactor Lab",
+      "Server-Side Templating & Session Store",
+      "Automated End-to-End Test Suite",
+      "Headless CMS Integration Project"
+    ],
+    quizzes: [
+      "Async JavaScript & Promises Quiz",
+      "HTTP Status Codes & REST API Quiz",
+      "CSS Flexbox, Grid & Specificity Quiz",
+      "Web Security, XSS & CORS Quiz",
+      "SQL Joins & Database Indexing Quiz",
+      "DOM Events & Browser Storage Quiz"
+    ]
+  },
+  "Computer Programming": {
+    campus: "North Campus · Blackboard",
+    courseCodes: ["CPAN 111", "CPAN 112", "CPAN 133", "CPAN 134", "CPAN 214"],
+    assignments: [
+      "Object-Oriented Banking App in Java",
+      "Binary Search Tree & Traversal Lab",
+      "Relational Database Normalization Project",
+      "Multithreaded TCP Socket Server Lab",
+      "Python Data Structures & CLI Utility",
+      "Unit Testing & Exception Handling Lab",
+      "Linux Shell Scripting Automation Task",
+      "Sorting Algorithm Benchmark Report",
+      "File I/O & Serialization Module",
+      "Capstone Software Architecture Spec"
+    ],
+    quizzes: [
+      "Big-O Time & Space Complexity Quiz",
+      "OOP Inheritance & Polymorphism Quiz",
+      "SQL Queries & ACID Transactions Quiz",
+      "Operating Systems & Threads Quiz",
+      "Recursion & Graph Traversal Quiz",
+      "Git Branching & SDLC Models Quiz"
+    ]
+  },
+  "Photography": {
+    campus: "Lakeshore Campus · Blackboard",
+    courseCodes: ["PHTO 101", "PHTO 114", "PHTO 202", "PHTO 218", "PHTO 225"],
+    assignments: [
+      "Three-Point Studio Portrait Series",
+      "Long Exposure & Night Light Study",
+      "Color Grading & RAW Workflow Portfolio",
+      "Architectural Perspective Control Set",
+      "Documentary Photo Essay (10 Frames)",
+      "Tabletop Commercial Product Shoot",
+      "Black & White Tonal Range Print Set",
+      "Environmental Location Portrait Series",
+      "High-Speed Motion Freeze Experiment",
+      "Curated Exhibition Contact Sheet"
+    ],
+    quizzes: [
+      "Exposure Triangle & Metering Quiz",
+      "Studio Strobe & Flash Sync Quiz",
+      "Focal Length & Depth of Field Quiz",
+      "Color Spaces & ICC Profiles Quiz",
+      "Copyright & Model Release Law Quiz",
+      "Natural vs. Artificial Lighting Quiz"
+    ]
+  },
+  "Film & Media Production": {
+    campus: "Lakeshore Campus · Blackboard",
+    courseCodes: ["FMPR 102", "FMPR 115", "FMPR 204", "FMPR 211", "FMPR 230"],
+    assignments: [
+      "3-Minute Narrative Short Rough Cut",
+      "Multi-Cam Studio Broadcast Rundown",
+      "Foley & Dialogue ADR Audio Mix Pass",
+      "Cinematography Shot List & Floor Plan",
+      "Documentary Pitch Bible & Budget",
+      "Color Correction & LUT Matching Lab",
+      "Location Sound Boom & Lav Sync Project",
+      "Post-Production Picture Lock Cut",
+      "Lighting Plot & Grip Equipment Spec",
+      "Festival Submission & Trailer Edit"
+    ],
+    quizzes: [
+      "180-Degree Rule & Continuity Quiz",
+      "Camera Sensors & Frame Rates Quiz",
+      "Set Safety & Production Call Sheets Quiz",
+      "Three-Act Screenplay Structure Quiz",
+      "Broadcast Audio Levels & Mixing Quiz",
+      "Editing Pacing & Montage Theory Quiz"
+    ]
+  },
+  "Business Administration": {
+    campus: "Lakeshore Campus · Blackboard",
+    courseCodes: ["BMGT 100", "ACCT 110", "MKTG 150", "ECON 105", "OPER 210"],
+    assignments: [
+      "SWOT & Porter's Five Forces Case Brief",
+      "Financial Statement & Ratio Analysis",
+      "Integrated Marketing Campaign Plan",
+      "Supply Chain Optimization Memo",
+      "Organizational Behaviour Case Deck",
+      "Break-Even & Capital Budgeting Sheet",
+      "B2B Sales Pitch & CRM Strategy Plan",
+      "Business Ethics & Governance Report",
+      "Market Entry Feasibility Study",
+      "Operations Forecasting Workbook"
+    ],
+    quizzes: [
+      "Financial Accounting Principles Quiz",
+      "Macroeconomics & Monetary Policy Quiz",
+      "Marketing Mix & Segmentation Quiz",
+      "Canadian Business Law & Contracts Quiz",
+      "Critical Path Project Management Quiz",
+      "Human Resources & Labour Relations Quiz"
+    ]
+  },
+  "Nursing": {
+    campus: "North Campus · Blackboard",
+    courseCodes: ["NURS 101", "NURS 112", "ANAT 110", "PHRM 201", "NURS 220"],
+    assignments: [
+      "Patient Care Plan & NANDA Diagnoses",
+      "Head-to-Toe Assessment Reflection Log",
+      "Pharmacology Dosage Calculation Sheet",
+      "Evidence-Based Practice Critique Paper",
+      "Community Health Teaching Plan",
+      "Therapeutic Communication Sim Log",
+      "Pathophysiology Case Study Analysis",
+      "Infection Control & PPE Clinical Audit",
+      "Pediatric Growth & Care Milestone Brief",
+      "Interprofessional Rounds Summary"
+    ],
+    quizzes: [
+      "Medication Math & IV Drip Rate Quiz",
+      "Cardiovascular & Respiratory Quiz",
+      "CNO Ethics & Scope of Practice Quiz",
+      "Fluids, Electrolytes & Acid-Base Quiz",
+      "Antimicrobial Pharmacology Quiz",
+      "Maternal & Newborn Care Quiz"
+    ]
+  },
+  "Architectural Technology": {
+    campus: "North Campus · Blackboard",
+    courseCodes: ["ARCH 101", "ARCH 115", "BLDG 202", "ARCH 214", "STRC 220"],
+    assignments: [
+      "Revit BIM Commercial Floor Plan Set",
+      "Ontario Building Code Egress Analysis",
+      "Wall Section & Thermal Envelope Detail",
+      "AutoCAD Foundation & Framing Package",
+      "Site Grading & Stormwater Drainage Plan",
+      "Structural Load Path Calculation Brief",
+      "LEED Sustainable Materials Spec Sheet",
+      "Staircase & Millwork Construction Detail",
+      "Fire Separation Assembly Schedule",
+      "Permit Drawing Set Coordination Check"
+    ],
+    quizzes: [
+      "Ontario Building Code Part 9 Quiz",
+      "Building Envelope & Vapour Control Quiz",
+      "Structural Steel & Concrete Systems Quiz",
+      "BIM Coordination & Clash Detection Quiz",
+      "Construction Contracts & Tendering Quiz",
+      "Zoning Bylaws & Setbacks Quiz"
+    ]
+  },
+  "Electromechanical Engineering": {
+    campus: "North Campus · Blackboard",
+    courseCodes: ["EMEC 101", "ELCT 112", "PLC 204", "ROBT 215", "CNTR 220"],
+    assignments: [
+      "PLC Ladder Logic Conveyor Program",
+      "3-Phase Motor Control Schematic Lab",
+      "SolidWorks Pneumatic Actuator Assembly",
+      "PID Closed-Loop Tuning Lab Report",
+      "Op-Amp Signal Conditioning Circuit Lab",
+      "Robotics Kinematics & Pick-Place Task",
+      "Hydraulic Circuit Pressure Drop Analysis",
+      "Mechatronic Fault Diagnostics Log",
+      "HMI Operator Screen Interface Design",
+      "Automated Sorting Cell Wiring Diagram"
+    ],
+    quizzes: [
+      "AC/DC Circuit & Thévenin Analysis Quiz",
+      "PLC Timers, Counters & I/O Quiz",
+      "Sensors, Transducers & Encoders Quiz",
+      "Lockout/Tagout & Electrical Safety Quiz",
+      "Fluid Power & Pneumatics Valves Quiz",
+      "Servo Drives & Feedback Control Quiz"
+    ]
+  },
+  _default: {
+    campus: "Humber College · Blackboard",
+    courseCodes: ["WRIT 100", "GNED 101", "HUMR 110", "MATH 105"],
+    assignments: [
+      "Academic Writing Research Proposal",
+      "Humber Success Portfolio Reflection",
+      "Collaborative Group Presentation Deck",
+      "Quantitative Reasoning Problem Set",
+      "Library Research & APA Citation Lab",
+      "Critical Thinking Case Analysis",
+      "Applied Ethics & Community Essay",
+      "Semester Learning Reflection Brief"
+    ],
+    quizzes: [
+      "Academic Integrity & Citation Quiz",
+      "College Readiness & Study Skills Quiz",
+      "Digital Literacy & Blackboard Quiz",
+      "Information Literacy & Sources Quiz",
+      "Quantitative Literacy Check-In Quiz"
+    ]
+  }
+};
+
 const HOBBIES_OPTIONS = [
   { label: "Photography", icon: "camera" },
   { label: "Gaming", icon: "gamepad" },
@@ -215,6 +503,7 @@ function defaultState() {
     calendarYear: 2026,
     calendarMonth: 11, // 0-indexed: 11 = December
     selectedDateISO: "2026-12-08",
+    calendarSeed: Math.floor(Math.random() * 1000000000),
     user: {
       fullName: "",
       email: "",
@@ -257,11 +546,20 @@ function loadState() {
     }
     const parsed = JSON.parse(raw);
     const base = defaultState();
-    return {
+    const merged = {
       ...base,
       ...parsed,
+      calendarSeed: typeof parsed.calendarSeed === "number" ? parsed.calendarSeed : base.calendarSeed,
       user: { ...base.user, ...(parsed.user || {}) }
     };
+    if (typeof parsed.calendarSeed !== "number") {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(merged));
+      } catch {
+        // Ignore storage quota issues
+      }
+    }
+    return merged;
   } catch {
     return defaultState();
   }
@@ -316,7 +614,181 @@ function navigate(screen, opts = {}) {
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
+function hashString(str) {
+  let h = 2166136261;
+  for (let i = 0; i < str.length; i++) {
+    h ^= str.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  return h >>> 0;
+}
+
+function createRng(seedInt) {
+  let s = seedInt >>> 0;
+  return function next() {
+    s += 0x6d2b79f5;
+    let t = Math.imul(s ^ (s >>> 15), 1 | s);
+    t ^= t + Math.imul(t ^ (t >>> 7), 61 | t);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+function shuffleWithRng(arr, rng) {
+  const copy = [...arr];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(rng() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
+const DUE_TIME_PRESETS = {
+  Assignment: [
+    { label: "11:59 PM", start24: "23:00", end24: "23:59" },
+    { label: "11:59 PM", start24: "23:00", end24: "23:59" },
+    { label: "11:59 PM", start24: "23:00", end24: "23:59" },
+    { label: "5:00 PM", start24: "16:00", end24: "17:00" },
+    { label: "8:00 PM", start24: "19:00", end24: "20:00" }
+  ],
+  Quiz: [
+    { label: "11:59 PM", start24: "23:00", end24: "23:59" },
+    { label: "11:30 PM", start24: "22:30", end24: "23:30" },
+    { label: "6:00 PM", start24: "17:00", end24: "18:00" },
+    { label: "4:00 PM", start24: "15:00", end24: "16:00" },
+    { label: "9:00 PM", start24: "20:00", end24: "21:00" }
+  ]
+};
+
+function getProgramDeadlinesForMonth(program, year, month) {
+  const seedBase = state.calendarSeed || 424242;
+  const monthRng = createRng(hashString(`${seedBase}:${year}-${month}`));
+  const daysInMonth = new Date(year, month + 1, 0).getDate();
+
+  // Keep December 2026 deadlines upcoming relative to Dec 8, 2026
+  const startDay = year === 2026 && month === 11 ? 8 : 1;
+  const endDay = year === 2026 && month === 11 ? 30 : daysInMonth;
+
+  const preferredDays = [];
+  const fallbackDays = [];
+  for (let d = startDay; d <= endDay; d++) {
+    if (year === 2026 && month === 11 && d === 25) continue;
+    const dow = new Date(year, month, d).getDay();
+    if (dow !== 6) {
+      preferredDays.push(d);
+    } else {
+      fallbackDays.push(d);
+    }
+  }
+
+  const count = 4 + Math.floor(monthRng() * 4); // 4 to 7 due dates per month
+  const dayPool = preferredDays.length >= count ? preferredDays : [...preferredDays, ...fallbackDays];
+  const pickedDays = shuffleWithRng(dayPool, monthRng)
+    .slice(0, count)
+    .sort((a, b) => a - b);
+
+  // Build slot types (guarantee a mix of assignments & quizzes)
+  const slotIsQuiz = pickedDays.map((_, i) => {
+    if (i === 0) return false;
+    if (i === 1) return true;
+    return monthRng() < 0.42;
+  });
+  const shuffledTypes = shuffleWithRng(slotIsQuiz, monthRng);
+
+  const slotTimes = pickedDays.map((_, i) => {
+    const typeKey = shuffledTypes[i] ? "Quiz" : "Assignment";
+    const options = DUE_TIME_PRESETS[typeKey];
+    return options[Math.floor(monthRng() * options.length)];
+  });
+
+  // Program-specific pool & rotation
+  const pool = PROGRAM_COURSEWORK[program] || PROGRAM_COURSEWORK._default;
+  const progRng = createRng(hashString(`${seedBase}:prog:${program || "general"}`));
+  const shuffledAssignments = shuffleWithRng(pool.assignments, progRng);
+  const shuffledQuizzes = shuffleWithRng(pool.quizzes, progRng);
+  const shuffledCourses = shuffleWithRng(pool.courseCodes, progRng);
+
+  const absMonth = year * 12 + month;
+  const assignOffset = ((absMonth * 3) % shuffledAssignments.length + shuffledAssignments.length) % shuffledAssignments.length;
+  const quizOffset = ((absMonth * 2) % shuffledQuizzes.length + shuffledQuizzes.length) % shuffledQuizzes.length;
+  const courseOffset = ((absMonth * 2) % shuffledCourses.length + shuffledCourses.length) % shuffledCourses.length;
+
+  let assignUsed = 0;
+  let quizUsed = 0;
+  const mm = String(month + 1).padStart(2, "0");
+
+  return pickedDays.map((day, idx) => {
+    const isQuiz = shuffledTypes[idx];
+    const dd = String(day).padStart(2, "0");
+    const iso = `${year}-${mm}-${dd}`;
+    const dateObj = new Date(year, month, day, 12, 0, 0);
+    const dateDisplay = dateObj.toLocaleDateString("en-US", {
+      month: "long",
+      day: "numeric",
+      year: "numeric"
+    });
+    const monthDayLabel = dateObj.toLocaleDateString("en-US", {
+      month: "long",
+      day: "numeric"
+    });
+    const shortMonthDay = dateObj.toLocaleDateString("en-US", {
+      month: "short",
+      day: "numeric"
+    });
+
+    let title;
+    if (isQuiz) {
+      title = shuffledQuizzes[(quizOffset + quizUsed) % shuffledQuizzes.length];
+      quizUsed += 1;
+    } else {
+      title = shuffledAssignments[(assignOffset + assignUsed) % shuffledAssignments.length];
+      assignUsed += 1;
+    }
+
+    const courseCode = shuffledCourses[(courseOffset + idx) % shuffledCourses.length];
+    const dueTime = slotTimes[idx];
+    const progLabel = program || "General Studies";
+
+    return {
+      id: `due-${year}-${mm}-${idx}`,
+      isAssignment: true,
+      itemType: isQuiz ? "Quiz" : "Assignment",
+      courseCode,
+      program: progLabel,
+      title,
+      category: isQuiz ? "Quiz" : "Assignment",
+      badge: isQuiz ? "QUIZ DUE" : "ASSIGNMENT DUE",
+      dateISO: iso,
+      dateDisplay,
+      shortMonthDay,
+      shortDate: `${monthDayLabel} · Due ${dueTime.label}`,
+      timeRange: `Due at ${dueTime.label}`,
+      startTime24: dueTime.start24,
+      endTime24: dueTime.end24,
+      campus: `${courseCode} · ${pool.campus}`,
+      image: "",
+      description: isQuiz
+        ? `Upcoming ${progLabel} quiz for ${courseCode}. Complete the online assessment on Blackboard before ${dueTime.label}.`
+        : `Upcoming ${progLabel} assignment submission for ${courseCode}. Upload your deliverables to Blackboard before ${dueTime.label}.`,
+      infoText: isQuiz
+        ? `Timed assessment for ${courseCode} (${progLabel}). Ensure a stable internet connection before starting.`
+        : `Submit final files via Blackboard under ${courseCode} (${progLabel}). Late penalties apply after ${dueTime.label}.`,
+      tags: program ? [program] : []
+    };
+  });
+}
+
 function getEventById(id) {
+  if (typeof id === "string" && id.startsWith("due-")) {
+    const match = /^due-(\d{4})-(\d{2})-(\d+)$/.exec(id);
+    if (match) {
+      const year = Number(match[1]);
+      const month = Number(match[2]) - 1;
+      const idx = Number(match[3]);
+      const list = getProgramDeadlinesForMonth(state.user.program, year, month);
+      if (list[idx]) return list[idx];
+      if (list.length > 0) return list[0];
+    }
+  }
   return EVENTS.find((e) => e.id === id) || EVENTS[0];
 }
 
@@ -997,6 +1469,37 @@ function renderEventCard(ev, isRecommended) {
   `;
 }
 
+function renderCalendarItemCard(ev) {
+  const typeClass = ev.isAssignment
+    ? ev.itemType === "Quiz"
+      ? "is-quiz"
+      : "is-assignment"
+    : "";
+  const badgeClass = ev.isAssignment
+    ? ev.itemType === "Quiz"
+      ? "badge-quiz"
+      : "badge-assignment"
+    : "";
+  return `
+    <div class="mini-event-item ${typeClass}">
+      <span class="category-badge ${badgeClass}">${escapeHTML(ev.badge)}</span>
+      <h4>${escapeHTML(ev.title)}</h4>
+      <p>${escapeHTML(ev.timeRange)} · ${escapeHTML(ev.campus)}</p>
+      ${ev.isAssignment
+      ? `<div class="cal-item-status deadline-status">${escapeHTML(ev.program)}</div>`
+      : `<div class="cal-item-status saved-status">✓ Saved to My Calendar</div>`
+    }
+      <div class="mini-event-actions">
+        <button type="button" class="btn btn-primary btn-sm" data-event-id="${ev.id}">View details ${ICONS.arrowRight}</button>
+        ${ev.isAssignment
+      ? `<button type="button" class="btn btn-outline btn-sm" data-set-rem-id="${ev.id}">${ICONS.bell} Remind</button>`
+      : ""
+    }
+      </div>
+    </div>
+  `;
+}
+
 /* Screen 4: Calendar */
 function renderCalendarScreen(container) {
   const year = state.calendarYear;
@@ -1007,8 +1510,31 @@ function renderCalendarScreen(container) {
   ];
   const monthTitle = `${monthNames[month]} ${year}`;
   const savedCalendarEvents = EVENTS.filter((ev) => state.calendarEventIds.includes(ev.id));
+  const monthDeadlines = getProgramDeadlinesForMonth(state.user.program, year, month);
+
+  const deadlineMap = new Map();
+  monthDeadlines.forEach((d) => deadlineMap.set(d.id, d));
+
+  // Ensure Weekly view also captures deadlines when a week spans across month boundaries
+  if (state.calendarView === "Weekly") {
+    const base = new Date(`${state.selectedDateISO}T12:00:00`);
+    const sunday = new Date(base);
+    sunday.setDate(base.getDate() - base.getDay());
+    for (let i = 0; i < 7; i++) {
+      const wd = new Date(sunday);
+      wd.setDate(sunday.getDate() + i);
+      const wy = wd.getFullYear();
+      const wm = wd.getMonth();
+      if (wy !== year || wm !== month) {
+        getProgramDeadlinesForMonth(state.user.program, wy, wm).forEach((d) => {
+          deadlineMap.set(d.id, d);
+        });
+      }
+    }
+  }
+
   const eventsByDate = {};
-  savedCalendarEvents.forEach((ev) => {
+  [...savedCalendarEvents, ...deadlineMap.values()].forEach((ev) => {
     if (!eventsByDate[ev.dateISO]) eventsByDate[ev.dateISO] = [];
     eventsByDate[ev.dateISO].push(ev);
   });
@@ -1041,7 +1567,16 @@ function renderCalendarScreen(container) {
         <button type="button" class="cal-cell ${isSelected ? "selected" : ""}" data-cal-date="${iso}">
           <span>${d}</span>
           ${dayEvents.length > 0
-          ? `<span class="cal-dot-row">${dayEvents.map(() => `<span class="cal-dot"></span>`).join("")}</span>`
+          ? `<span class="cal-dot-row">${dayEvents
+            .map((ev) => {
+              const dotClass = ev.isAssignment
+                ? ev.itemType === "Quiz"
+                  ? "quiz"
+                  : "assignment"
+                : "";
+              return `<span class="cal-dot ${dotClass}" title="${escapeHTML(ev.title)}"></span>`;
+            })
+            .join("")}</span>`
           : ""
         }
         </button>
@@ -1073,7 +1608,16 @@ function renderCalendarScreen(container) {
         <div class="week-day-col ${isSelected ? "selected" : ""}" data-cal-date="${iso}">
           <div style="font-size:0.75rem; color:var(--text-muted); font-weight:700;">${d.toLocaleDateString("en-US", { weekday: "short" })}</div>
           <div class="week-day-num">${d.getDate()}</div>
-          ${dayEvents.map((ev) => `<span class="week-chip">${escapeHTML(ev.title)}</span>`).join("")}
+          ${dayEvents
+          .map((ev) => {
+            const chipClass = ev.isAssignment
+              ? ev.itemType === "Quiz"
+                ? "quiz"
+                : "assignment"
+              : "";
+            return `<span class="week-chip ${chipClass}" title="${escapeHTML(ev.title)}">${escapeHTML(ev.title)}</span>`;
+          })
+          .join("")}
         </div>
       `);
     }
@@ -1084,29 +1628,20 @@ function renderCalendarScreen(container) {
       <div style="padding:10px 4px;">
         <p style="margin:0 0 14px; color:var(--text-muted); font-weight:600;">Schedule for ${escapeHTML(selectedFormatted)}</p>
         ${selectedDayEvents.length === 0
-        ? `<p style="color:var(--text-light);">No events on your calendar for this day yet. Add an event from the Events tab to see it here.</p>`
-        : selectedDayEvents
-          .map(
-            (ev) => `
-                    <div class="mini-event-item">
-                      <span class="category-badge">${escapeHTML(ev.badge)}</span>
-                      <h4>${escapeHTML(ev.title)}</h4>
-                      <p>${escapeHTML(ev.timeRange)} · ${escapeHTML(ev.campus)}</p>
-                      <button type="button" class="btn btn-primary btn-sm" data-event-id="${ev.id}">View details ${ICONS.arrowRight}</button>
-                    </div>
-                  `
-          )
-          .join("")
+        ? `<p style="color:var(--text-light);">No events or deadlines on your calendar for this day yet. Add an event from the Events tab or select a highlighted deadline.</p>`
+        : selectedDayEvents.map((ev) => renderCalendarItemCard(ev)).join("")
       }
       </div>
     `;
   }
 
+  const activeProgramLabel = state.user.program || "General Studies";
+
   container.innerHTML = `
     <div class="page-container">
       <div class="page-header-block">
         <h1>Calendar</h1>
-        <p>Browse upcoming events, deadlines and important dates.</p>
+        <p>Browse upcoming events, program assignments, quizzes, and important dates.</p>
       </div>
 
       <div class="segmented-control" role="tablist">
@@ -1126,6 +1661,17 @@ function renderCalendarScreen(container) {
             <h2>${escapeHTML(monthTitle)}</h2>
             <button type="button" class="icon-circle-btn" id="cal-next" aria-label="Next month">${ICONS.chevronRight}</button>
           </div>
+          <div class="calendar-legend-bar">
+            <div class="calendar-program-pill">
+              <span>Program: <strong>${escapeHTML(activeProgramLabel)}</strong></span>
+              <button type="button" class="calendar-change-prog-btn" id="cal-change-program">Change</button>
+            </div>
+            <div class="calendar-legend">
+              <span class="legend-item"><span class="cal-dot"></span> Event</span>
+              <span class="legend-item"><span class="cal-dot assignment"></span> Assignment</span>
+              <span class="legend-item"><span class="cal-dot quiz"></span> Quiz</span>
+            </div>
+          </div>
           ${calendarViewHtml}
         </div>
 
@@ -1134,24 +1680,38 @@ function renderCalendarScreen(container) {
           ${selectedDayEvents.length === 0
       ? `
                 <p style="color:var(--text-muted); font-size:0.92rem; margin:0 0 14px;">
-                  No events saved to your calendar for this date yet.
+                  No events or deadlines scheduled for this date.
                 </p>
                 <button type="button" class="btn btn-primary btn-sm btn-block" id="cal-browse-events">
                   Browse Upcoming Events
                 </button>
               `
-      : selectedDayEvents
-        .map((ev) => `
-                      <div class="mini-event-item">
-                        <span class="category-badge">${escapeHTML(ev.badge)}</span>
-                        <h4>${escapeHTML(ev.title)}</h4>
-                        <p>${escapeHTML(ev.timeRange)} · ${escapeHTML(ev.campus)}</p>
-                        <div style="font-size:0.78rem; color:var(--success); font-weight:700; margin-bottom:8px;">✓ Saved to My Calendar</div>
-                        <button type="button" class="btn btn-primary btn-sm" data-event-id="${ev.id}">View details ${ICONS.arrowRight}</button>
-                      </div>
-                    `)
-        .join("")
+      : selectedDayEvents.map((ev) => renderCalendarItemCard(ev)).join("")
     }
+
+          <div class="upcoming-deadlines-section">
+            <div class="upcoming-deadlines-header">
+              <h4>${escapeHTML(monthNames[month])} Deadlines</h4>
+              <span class="deadlines-count-pill">${monthDeadlines.length} due</span>
+            </div>
+            <div class="deadline-list">
+              ${monthDeadlines
+      .map((item) => {
+        const isCurrent = item.dateISO === state.selectedDateISO;
+        const typeCls = item.itemType === "Quiz" ? "quiz" : "assignment";
+        return `
+                    <button type="button" class="deadline-list-row ${isCurrent ? "active" : ""}" data-cal-date="${item.dateISO}">
+                      <span class="deadline-date-chip ${typeCls}">${escapeHTML(item.shortMonthDay)}</span>
+                      <span class="deadline-row-info">
+                        <span class="deadline-row-title">${escapeHTML(item.title)}</span>
+                        <span class="deadline-row-meta">${escapeHTML(item.courseCode)} · ${escapeHTML(item.itemType)} · ${escapeHTML(item.timeRange)}</span>
+                      </span>
+                    </button>
+                  `;
+      })
+      .join("")}
+            </div>
+          </div>
         </aside>
       </div>
 
@@ -1202,6 +1762,11 @@ function renderCalendarScreen(container) {
     render();
   };
 
+  const changeProgBtn = document.getElementById("cal-change-program");
+  if (changeProgBtn) {
+    changeProgBtn.onclick = openEditProfileModal;
+  }
+
   container.querySelectorAll("[data-cal-date]").forEach((el) => {
     el.onclick = () => {
       state.selectedDateISO = el.dataset.calDate;
@@ -1219,27 +1784,33 @@ function renderCalendarScreen(container) {
     btn.onclick = () => navigate("event-detail", { eventId: btn.dataset.eventId });
   });
 
+  container.querySelectorAll("[data-set-rem-id]").forEach((btn) => {
+    btn.onclick = () => navigate("set-reminder", { eventId: btn.dataset.setRemId, editingReminderId: null });
+  });
+
+  const syncableItems = [...savedCalendarEvents, ...monthDeadlines];
+
   document.getElementById("sync-apple").onclick = () => {
-    if (savedCalendarEvents.length === 0) {
+    if (syncableItems.length === 0) {
       showToast("Add an event to your calendar first before syncing.");
       return;
     }
-    downloadICS(savedCalendarEvents, "humber-inform-apple-calendar.ics");
+    downloadICS(syncableItems, "humber-inform-apple-calendar.ics");
     showToast("Downloaded .ics file for Apple Calendar!");
   };
 
   document.getElementById("sync-google").onclick = () => {
-    if (savedCalendarEvents.length === 0) {
+    if (syncableItems.length === 0) {
       showToast("Add an event to your calendar first before syncing.");
       return;
     }
-    const targetEv = selectedDayEvents[0] || savedCalendarEvents[0];
+    const targetEv = selectedDayEvents[0] || syncableItems[0];
     window.open(buildGoogleCalendarUrl(targetEv), "_blank", "noopener");
     showToast(`Opened Google Calendar for ${targetEv.title}`);
   };
 
   document.getElementById("sync-other").onclick = () => {
-    if (savedCalendarEvents.length === 0) {
+    if (syncableItems.length === 0) {
       showToast("Add an event to your calendar first before syncing.");
       return;
     }
@@ -1253,7 +1824,7 @@ function renderCalendarScreen(container) {
       `
     );
     document.getElementById("download-other-ics").onclick = () => {
-      downloadICS(savedCalendarEvents, "humber-inform-events.ics");
+      downloadICS(syncableItems, "humber-inform-events.ics");
       closeModal();
       showToast("Calendar .ics file downloaded!");
     };
@@ -1263,7 +1834,12 @@ function renderCalendarScreen(container) {
 /* Screen 5: Event Details */
 function renderEventDetailScreen(container) {
   const ev = getEventById(state.selectedEventId);
-  const isInCalendar = state.calendarEventIds.includes(ev.id);
+  const isInCalendar = ev.isAssignment || state.calendarEventIds.includes(ev.id);
+  const badgeClass = ev.isAssignment
+    ? ev.itemType === "Quiz"
+      ? "badge-quiz"
+      : "badge-assignment"
+    : "";
 
   container.innerHTML = `
     <div class="page-container narrow">
@@ -1272,9 +1848,15 @@ function renderEventDetailScreen(container) {
       </div>
 
       <article class="detail-card">
-        <img class="detail-banner" src="${escapeHTML(ev.image)}" alt="${escapeHTML(ev.title)}" />
+        ${ev.image
+      ? `<img class="detail-banner" src="${escapeHTML(ev.image)}" alt="${escapeHTML(ev.title)}" />`
+      : `<div class="detail-academic-banner ${ev.itemType === "Quiz" ? "is-quiz" : "is-assignment"}">
+           <div class="detail-academic-course">${escapeHTML(ev.courseCode || "COURSEWORK")}</div>
+           <div class="detail-academic-prog">${escapeHTML(ev.program || "Humber College")}</div>
+         </div>`
+    }
         <div class="detail-body">
-          <span class="category-badge">${escapeHTML(ev.badge)}</span>
+          <span class="category-badge ${badgeClass}">${escapeHTML(ev.badge)}</span>
           <h1 class="detail-title">${escapeHTML(ev.title)}</h1>
           <p class="detail-desc">${escapeHTML(ev.description)}</p>
 
@@ -1289,32 +1871,32 @@ function renderEventDetailScreen(container) {
             <div class="meta-row">
               <div class="meta-icon">${ICONS.clock}</div>
               <div>
-                <div class="meta-label">Time</div>
+                <div class="meta-label">${ev.isAssignment ? "Due Time" : "Time"}</div>
                 <div class="meta-val">${escapeHTML(ev.timeRange)}</div>
               </div>
             </div>
             <div class="meta-row">
               <div class="meta-icon">${ICONS.pin}</div>
               <div>
-                <div class="meta-label">Location</div>
+                <div class="meta-label">${ev.isAssignment ? "Course & Platform" : "Location"}</div>
                 <div class="meta-val">${escapeHTML(ev.campus)}</div>
               </div>
             </div>
           </div>
 
           <div class="info-callout">
-            <h3>Event information</h3>
+            <h3>${ev.isAssignment ? "Submission details" : "Event information"}</h3>
             <p>${escapeHTML(ev.infoText)}</p>
           </div>
 
           <div class="detail-actions">
             <button type="button" class="btn btn-primary btn-block" id="btn-add-cal">
               ${ICONS.calendarPlus}
-              <span>${isInCalendar ? "Added to Calendar ✓ (Download .ics)" : "Add to Calendar"}</span>
+              <span>${ev.isAssignment ? "On Your Calendar ✓ (Download .ics)" : isInCalendar ? "Added to Calendar ✓ (Download .ics)" : "Add to Calendar"}</span>
             </button>
             <button type="button" class="btn btn-outline btn-block" id="btn-add-cal-rem">
               ${ICONS.bell}
-              <span>Add to Calendar and Set a Reminder</span>
+              <span>${ev.isAssignment ? "Set a Deadline Reminder" : "Add to Calendar and Set a Reminder"}</span>
             </button>
           </div>
         </div>
@@ -1328,7 +1910,7 @@ function renderEventDetailScreen(container) {
   };
 
   document.getElementById("btn-add-cal").onclick = () => {
-    if (!state.calendarEventIds.includes(ev.id)) {
+    if (!ev.isAssignment && !state.calendarEventIds.includes(ev.id)) {
       state.calendarEventIds.push(ev.id);
       saveState();
       showToast(`"${ev.title}" added to your Humber Inform calendar!`);
@@ -1340,7 +1922,7 @@ function renderEventDetailScreen(container) {
   };
 
   document.getElementById("btn-add-cal-rem").onclick = () => {
-    if (!state.calendarEventIds.includes(ev.id)) {
+    if (!ev.isAssignment && !state.calendarEventIds.includes(ev.id)) {
       state.calendarEventIds.push(ev.id);
       saveState();
     }
@@ -1508,7 +2090,7 @@ function renderSetReminderScreen(container) {
         }
       }
 
-      if (!state.calendarEventIds.includes(ev.id)) {
+      if (!ev.isAssignment && !state.calendarEventIds.includes(ev.id)) {
         state.calendarEventIds.push(ev.id);
       }
 
